@@ -29,6 +29,16 @@ JavaScript, Bootstrap 5 and Bootstrap Icons.
 - `assets/img/`: logos and image assets
 - `assets/vendor/`: supporting front-end libraries
 
+Homepage images in `assets/img/`:
+
+- `hero-flow.png`: transparent hero illustration
+- `classes-community.png`: classes and practice
+- `open-flow-night.png`: community events
+- `community-welcome.png`: FAQ image, displayed at its natural proportions
+
+Training-path icons are inline SVGs. Layout and brand overrides remain
+in `index.html` pending consolidation into `assets/css/main.css`.
+
 Temporary brand and form styles remain in `index.html` until the
 dedicated CSS pass.
 
@@ -49,9 +59,9 @@ No custom backend is required.
 - [x] Integrate the founding-list form and class registration link
 - [x] Add social links, analytics and initial SEO metadata
 - [x] Publish the updated HTML
-- [ ] Verify a real signup, subscriber group and confirmation flow
-- [ ] Confirm Eventbrite details and registration availability
-- [ ] Check the deployed page and form on mobile
+- [x] Verify a real signup, subscriber group and confirmation flow
+- [x] Confirm Eventbrite details and registration availability
+- [x] Check the deployed page and form on mobile
 - [ ] Add the confirmed canonical URL and social preview image
 
 ## Next
@@ -65,6 +75,14 @@ Keep the Founding Interest List distinct from paid membership.
 Keep the facility address private until announced.
 
 ## Version history
+
+### v0.2.0 - 2026-10-22
+
+- Add hero, classes, Open Flow and community image placements
+- Introduce training paths, badge icons and equipment-access guidance
+- Expand Open Flow event content and independent-practice FAQs
+- Refine typography, brand accents, navigation and signup buttons
+- Improve responsive image sizing, section spacing and footer styling
 
 ### v0.1.0 - 2026-10-13
 
