@@ -1,80 +1,59 @@
 # The Rio Flows
 
-Website for a movement gym and flow arts community in Harlingen, Texas.
+**Move different.** A flow arts community and movement gym in development in the Rio Grande Valley, Texas.
 
-**Move different.**
+[therioflows.com](https://therioflows.com/) · Prelaunch · v0.3.0 · GitHub Pages
 
-## Status
+## Pages
 
-- Phase 1: landing page with signup and class-registration integrations
-- Target gym opening: January 2027
-- Last updated: 2026-10-13
-- Hosting workflow: GitHub Pages
+- `source/index.html`: Introduce the gym, Open Flow nights, training paths and movement philosophy. Collect Founding List signups, event alerts and general inquiries.
+- `source/classes.html`: Explore planned courses and badges, choose class alerts by discipline and preferred time, or apply to teach.
+- `source/artists.html`: Watch artist reels, plan performance sets and breaks, request a booking or workshop, or apply to perform.
 
-## Purpose
+The Founding List is free. Class alerts do not reserve a spot, and booking requests require confirmation. Keep the facility address and opening date private until announced.
 
-- Introduce Rio Flows, its disciplines and movement philosophy
-- Build the Founding Interest List
-- Promote introductory classes and community practice
-- Connect visitors with Instagram, TikTok and Facebook
+## Development
 
-## Stack and structure
+Adapted from BootstrapMade’s Mentor template using Bootstrap 5, Bootstrap Icons, HTML, CSS and vanilla JavaScript. No build step or custom backend.
 
-Adapted from BootstrapMade's Mentor template using HTML, CSS,
-JavaScript, Bootstrap 5 and Bootstrap Icons.
+From the repository root, run `python -m http.server 8000 --directory source` and open [localhost:8000](http://localhost:8000/). Local forms use the live endpoint.
 
-- `index.html`: homepage, metadata and signup integration
-- `assets/css/main.css`: existing template stylesheet
-- `assets/js/main.js`: existing template behavior
-- `assets/img/`: logos and image assets
-- `assets/vendor/`: supporting front-end libraries
+- `source/assets/css/main.css`: shared branding, responsive layouts and motion styles.
+- `source/assets/js/main.js`: navigation, Canvas animation, SVG motion, forms, artist filtering, reel playback, set planner and analytics.
+- `source/assets/img/`: logos, `hero-flow.png` and `flowbiwan.jpg`.
+- `source/assets/vid/flowbiwan/01.mp4`: Flowbi-wan’s performance reel.
 
-Homepage images in `assets/img/`:
-
-- `hero-flow.png`: transparent hero illustration
-- `classes-community.png`: classes and practice
-- `open-flow-night.png`: community events
-- `community-welcome.png`: FAQ image, displayed at its natural proportions
-
-Training-path icons are inline SVGs. Layout and brand overrides remain
-in `index.html` pending consolidation into `assets/css/main.css`.
-
-Temporary brand and form styles remain in `index.html` until the
-dedicated CSS pass.
+To add an artist, duplicate the `.rio-profile` card in `artists.html`. Update the copy, links, media and data attributes. Roles and disciplines drive booking choices and filters. Search appears with the second profile.
 
 ## Integrations
 
-- MailerLite: Founding List form `IpSPYP`, account `2708378`
-- Eventbrite: Intro to Staff registration
-- Google Analytics 4: `G-74NJ8V9TXS`
-- SEO: page metadata, social metadata and Organization JSON-LD
+- **Formspark:** All forms share endpoint `177Ye2q6F`. Email subjects identify each request. Use the `gym_updates`, `open_flow_updates` and `class_updates` fields to distinguish opt-ins from inquiries. Follow up and process opt-outs manually.
+- **GA4:** `G-74NJ8V9TXS` tracks calls to action, class preferences, reel engagement, planner use and form activity. Only successful submissions trigger `generate_lead`, grouped by `form_type`.
+- **SEO:** Each page includes a canonical URL, social metadata and Organization JSON-LD.
 
-MailerLite processes email signups. Eventbrite handles registration.
-No custom backend is required.
+## Release checklist
 
-## Phase 1 checklist
-
-- [x] Replace template content with Rio Flows branding and messaging
-- [x] Establish responsive philosophy tiles and simplified navigation
-- [x] Integrate the founding-list form and class registration link
-- [x] Add social links, analytics and initial SEO metadata
-- [x] Publish the updated HTML
-- [x] Verify a real signup, subscriber group and confirmation flow
-- [x] Confirm Eventbrite details and registration availability
-- [x] Check the deployed page and form on mobile
-- [ ] Add the confirmed canonical URL and social preview image
+- [x] Check responsive layouts, internal links and simulated form submissions
+- [ ] Verify the deployed profile photo, MP4 playback and motion controls on mobile
+- [ ] Confirm Formspark inbox delivery and opt-in fields with live test submissions
+- [ ] Verify GA4 events in DebugView, mark `generate_lead` as a key event and register `form_type` as an event-scoped custom dimension
+- [ ] Preserve the existing MailerLite subscriber’s preferences before retiring the old list
 
 ## Next
 
-- Consolidate inline styles into `main.css`
-- Add real movement photography and video
-- Build a dedicated Staff Fundamentals / Intro to Staff page
-- Expand schedules and membership details as plans are confirmed
-
-Keep the Founding Interest List distinct from paid membership.
-Keep the facility address private until announced.
+- Publish confirmed class dates, registration links and Open Flow events.
+- Add approved artist and instructor profiles, guided flows and original footage.
+- Publish membership options once finalized.
+- Evaluate a Flow Lab storefront for original accessories and merchandise.
 
 ## Version history
+
+### v0.3.0 - 2026-12-13
+
+- Add dedicated Classes and Artists pages, instructor applications and performance booking
+- Replace the MailerLite embed and Eventbrite registration link with Formspark interest forms
+- Introduce River Weave, animated Open Flow artwork, illustrated badges and movement diagrams
+- Simplify navigation, expand the footer and track visitor actions in GA4
 
 ### v0.2.0 - 2026-10-22
 
